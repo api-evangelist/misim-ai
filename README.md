@@ -66,7 +66,7 @@
 
 MISIM.AI provides an Israeli tax research tool for accountants, offering VAT calculations, filing dates, tax authority forms, and legislation searches. It connects to Claude and ChatGPT for AI assistance without requiring registration, and sources official tax authority and Knesset data. The service is aimed at freelancers, self‑employed professionals, and employees in Israel, delivering quick, sourced tax answers.
 
-**Areas:** Finance · Tax · AI · Israel · Accounting
+**Areas:** Finance · Tax · Artificial Intelligence · Israel · Accounting
 
 ## MISIM.AI on APIs.io
 
@@ -74,29 +74,32 @@ Everything profiled for MISIM.AI is published on APIs.io rather than in this rep
 
 ### APIs (1)
 
-- [MISIM.AI API](https://apis.io/apis/misim-ai/misimai-api/) — MISIM.AI provides a Hebrew tax research assistant API (no public contract found).
+- [MISIM.AI API](https://apis.io/apis/misim-ai/misimai-api/) — Public read‑only MCP & Discovery API providing Israeli tax research tools.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [MISIM.AI Domain Security](https://apis.io/security/misim-ai/misim-ai-domain-security/)
+- [MISIM.AI Trust Center](https://apis.io/security/misim-ai/misim-ai-trust-center/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://misim.ai/)
+- [Website](https://www.misim.ai/)
+- [Security](https://www.misim.ai/security)
+- [Compliance](https://www.misim.ai/security)
 - [Terms of service](https://www.misim.ai/terms)
 - [Privacy policy](https://www.misim.ai/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 7.9** — minimal · rubric 0.28.0 · scored 2026-11-18
+**Kin Score 7.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -107,14 +110,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 17.0 |
 
-**Agent readiness 6.7** — agent-aware
+**Agent readiness 3.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -133,6 +136,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
